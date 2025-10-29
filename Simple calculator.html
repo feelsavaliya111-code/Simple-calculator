@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <title>Simple calcuator</title>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <p>a = 10 ,b = 5</p>
+    <p id="add"></p>
+    <p id="sub"></p>
+    <p id="mult"></p>
+    <p id="div"></p>
+    
+    <script>    
+        var a = 10;
+        var b = 5;
+
+        var addition = a + b;
+        var subtraction = a - b;
+        var multiplication = a * b;
+        var division = a / b;
+
+        document.getElementById("add").innerHTML = "Addition of a and b: " + addition;
+        document.getElementById("sub").innerHTML = "Subtraction of a and b: " + subtraction;
+        document.getElementById("mult").innerHTML = "Multiplication of a and b: " + multiplication;
+        document.getElementById("div").innerHTML = "Division of a and b: " + division;
+
+    </script>
+</body>
+</html>
